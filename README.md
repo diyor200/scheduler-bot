@@ -102,7 +102,7 @@ The scheduler polls every 30 seconds and fires any schedule whose `hour:minute` 
 |-----------------------|----------|----------------------|--------------------------|
 | `TELEGRAM_BOT_TOKEN`  | ✅       | —                    | Your bot token           |
 | `DB_PATH`             | ❌       | `./scheduler.db`     | Path to the SQLite file  |
-
+| `TZ`                 | ✅       | -                    | Timezone                  |
 ---
 
 ## Notes

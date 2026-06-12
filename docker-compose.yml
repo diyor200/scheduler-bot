@@ -4,6 +4,6 @@ services:
     restart: unless-stopped
     environment:
       - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN}
-      - TZ=Asia/Tashkent
+      - TZ=${TZ}
     volumes:
       - ./data:/app/data
