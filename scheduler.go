@@ -34,7 +34,7 @@ func (s *Scheduler) Start() {
 }
 
 func (s *Scheduler) loop() {
-	ticker := time.NewTicker(30 * time.Second)
+	ticker := time.NewTicker(10 * time.Second)
 	defer ticker.Stop()
 
 	// Run once immediately on start
