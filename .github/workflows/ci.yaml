@@ -93,7 +93,7 @@ jobs:
             docker run -d --name tg-scheduler-bot \
               --restart unless-stopped \
               -e TELEGRAM_BOT_TOKEN=${{ secrets.TELEGRAM_BOT_TOKEN }} \
-              -e TZ=Asia/Tashkent \
+              -e TZ=${{ secrets.TZ }} \
               -e DB_PATH=/app/data/scheduler.db \
               -v /opt/tg-scheduler-bot/data:/app/data \
               ${{ secrets.DOCKER_USERNAME }}/tg-scheduler-bot:latest
